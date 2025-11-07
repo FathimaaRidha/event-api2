@@ -1,0 +1,12 @@
+[
+  {
+    "eventId": "EVT-1762491874838",
+    "title": "Event 1",
+    "description": "",
+    "date": "2025-11-30T12:00:00",
+    "location": "New York",
+    "maxAttendees": 100,
+    "currentAttendees": 0,
+    "status": "upcoming"
+  }
+]
